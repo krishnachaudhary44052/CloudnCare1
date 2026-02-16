@@ -1,0 +1,17 @@
+.coming-soon-container{
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #d0eaff, #ffffff, #d4f5e1);
+    overflow: hidden;
+    position: relative;
+}
+@media screen and (max-width: 768px) {
+    .coming-soon-container {
+        min-height: 35vh;
+        padding: 20px;
+    }
+    
+}
